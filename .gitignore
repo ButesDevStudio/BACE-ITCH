@@ -1,0 +1,33 @@
+/target/
+**/target/
+**/__pycache__/
+*.itch
+*.bace
+*.gz
+*.dbn
+*.pcap
+/bench-out*/
+/run-*/
+results.json
+trials.jsonl
+*.parquet
+*.itch.*
+*.bace.*
+*.zip
+*.zst
+*.log
+.DS_Store
+# Local output of the optional research comparison
+answer.json
+runs.jsonl
+/bench-out-flow/
+
+# These eight historical trial sets are inputs to the release audit.
+!/evidence/ap1/2019/trials.jsonl
+!/evidence/ap1/2021/trials.jsonl
+!/evidence/placement/2019/trials.jsonl
+!/evidence/placement/2021/trials.jsonl
+!/evidence/projection/2019/trials.jsonl
+!/evidence/projection/2021/trials.jsonl
+!/evidence/ranges/2019/trials.jsonl
+!/evidence/ranges/2021/trials.jsonl
