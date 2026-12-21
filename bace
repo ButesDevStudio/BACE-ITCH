@@ -1,0 +1,57 @@
+#!/bin/sh
+# Source checkout launcher. The standalone release/bace needs none of this script.
+set -eu
+umask 077
+here=$(CDPATH= cd -P "$(dirname "$0")/benchmarks" && pwd)
+tool=bace
+reproduce=no
+case "${1:-}" in
+  bench|benchmark)
+    if [ "$#" = 2 ] && [ "$2" = --check ]; then
+      exec python3 -B "$here/audit.py"
+    fi
+    shift
+    if [ "$#" -gt 1 ]; then
+      tool=bace-bench
+      reproduce=yes
+    else
+      set -- bench "$@"
+    fi ;;
+  v1-convert|v1-scan|v1-query|arrow) tool=bace-bench ;;
+esac
+
+# BACE_BIN explicitly selects a legacy benchmark executable for compatibility tests.
+if [ -n "${BACE_BIN:-}" ] && [ "$tool" = bace ]; then
+    tool=bace-bench
+    case "${1:-}" in
+      convert) shift; set -- v1-convert "$@" ;;
+      query) shift; set -- v1-query "$@" ;;
+      place) shift; set -- v1-place "$@" ;;
+      sum-shares)
+        shift
+        if [ "${1:-}" = --ranges ]; then shift; set -- v1-sum-ranges "$@"
+        else set -- v1-sum-shares "$@"; fi ;;
+      inspect|restore|verify|recover|orders) : ;;
+      *) echo 'Legacy BACE_BIN only supports checked archive operations.' >&2; exit 2 ;;
+    esac
+fi
+case "$tool" in
+  bace) bin=${BACE_PROGRAM:-} ;;
+  bace-bench) bin=${BACE_BIN:-${BACE_HARNESS:-}} ;;
+esac
+if [ -z "$bin" ]; then
+    target=${CARGO_TARGET_DIR:-"$here/target"}
+    bin="$target/release/$tool"
+    if command -v cargo >/dev/null 2>&1; then
+        cargo build --release --locked --quiet --features full-fast,compare-wire,cold-advice,parallel-restore \
+          --manifest-path "$here/Cargo.toml" --target-dir "$target" --bin "$tool"
+    elif [ ! -x "$bin" ]; then
+        echo 'Run the standalone bace binary, or install stable Rust to build from source.' >&2
+        exit 1
+    fi
+fi
+[ -x "$bin" ] && [ -f "$bin" ] || { echo "Missing binary $bin" >&2; exit 1; }
+if [ "$reproduce" = yes ]; then
+    exec python3 -B "$here/reproduce.py" "$bin" "$@"
+fi
+exec "$bin" "$@"

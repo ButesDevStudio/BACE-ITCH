@@ -1,0 +1,11 @@
+{
+  "year": "2019",
+  "rows": 80733588,
+  "restore_checked_bytes": 2473980871,
+  "raw_slice_sha256": "9acba2128002067226179bf0799392bf1937c74861a74e4b75d867f73b9c7f7b",
+  "bidirectional_ap1": true,
+  "cross_lookup_checks": 80,
+  "damage_rejections_per_reader": 6,
+  "strict_and_ranges": true,
+  "workers": 4
+}

@@ -1,0 +1,66 @@
+{
+  "2019": {
+    "current": {
+      "archive_bytes": 558338019,
+      "blocks": 1232,
+      "page_size": 16384,
+      "quantity_payload_bytes": 18366183,
+      "left": 6906,
+      "right": 1966,
+      "map_page": 984,
+      "map_page_crossings": 2,
+      "original_pages": 8450,
+      "always_left_pages": 7696,
+      "placed_pages": 5343
+    },
+    "candidate": {
+      "archive_bytes": 558338019,
+      "blocks": 1232,
+      "page_size": 16384,
+      "quantity_payload_bytes": 18366183,
+      "left": 6399,
+      "right": 1733,
+      "map_page": 1724,
+      "map_page_crossings": 2,
+      "original_pages": 8450,
+      "always_left_pages": 7696,
+      "placed_pages": 4856,
+      "more": 723,
+      "fewer": 725,
+      "lookup_pages": 25698,
+      "prior_lookup_pages": 25700
+    }
+  },
+  "2021": {
+    "current": {
+      "archive_bytes": 973207803,
+      "blocks": 2033,
+      "page_size": 16384,
+      "quantity_payload_bytes": 36935907,
+      "left": 11841,
+      "right": 2910,
+      "map_page": 1513,
+      "map_page_crossings": 2,
+      "original_pages": 13979,
+      "always_left_pages": 12793,
+      "placed_pages": 9386
+    },
+    "candidate": {
+      "archive_bytes": 973207803,
+      "blocks": 2033,
+      "page_size": 16384,
+      "quantity_payload_bytes": 36935907,
+      "left": 11081,
+      "right": 2699,
+      "map_page": 2484,
+      "map_page_crossings": 2,
+      "original_pages": 13979,
+      "always_left_pages": 12793,
+      "placed_pages": 8690,
+      "more": 1082,
+      "fewer": 1085,
+      "lookup_pages": 42654,
+      "prior_lookup_pages": 42657
+    }
+  }
+}

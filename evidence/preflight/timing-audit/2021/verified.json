@@ -1,0 +1,27 @@
+{
+  "readers": {
+    "original": {
+      "bytes": 973207803,
+      "sha256": "8920a1cda9720a38ebe462287e7657ed7f412fbeb10033e42433065c5e0b7e4c",
+      "wire_checked": 4127602050
+    },
+    "pq65": {
+      "bytes": 1706420723,
+      "sha256": "f223a0674721037f7d0ad5806bb89c657e378e21b2a2e517dacbac927c9b71d4",
+      "wire_checked": 4127602050
+    },
+    "pq262": {
+      "bytes": 1698328219,
+      "sha256": "d9a92891c572502e19a359f7a6f27c1f6251c4a296246e4ea44308493fc1b7b4",
+      "wire_checked": 4127602050
+    }
+  },
+  "rows": 133187728,
+  "source_sha256": "08e61386c30a478aed37de19963b336a1ec3f7586fe4900973aab3850e54e8ca",
+  "source_bytes": 4127602050,
+  "executable": "a62919338ca270bd48a65619482c8e54156c2e544d043da859c816f66cfac0e0",
+  "nonempty": {
+    "frozen": 24,
+    "AAPL": 16
+  }
+}

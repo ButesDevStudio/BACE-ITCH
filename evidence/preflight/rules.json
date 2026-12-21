@@ -1,0 +1,6 @@
+{
+  "query": "Interleave all three readers across 24 frozen windows + 16 AAPL open-burst seconds per day. Separate warm resident and cold evicted, 36 repetitions per window, zero answer errors, show every p999 nearest-rank and max, flag sparse tails. Compare 65536 and 262144 Parquet groups with Zstd 3, dictionary on symbol/locate/kind, delta tracking/time, BSS. Never assume equal physical projection.",
+  "decode": "No new format or writer changes. Same two frozen archives. Reject on any integrity or compatibility failure. Five paired primed 4-worker decoded scans per day. Keep reader speed change only with both session median times lower plus >=3 percent geometric mean gain, no >5 percent one-worker median regression. At most 2 attempts per hypothesis, 3 total. Report restored wire separately.",
+  "validation": "Source checksums plus exact wire comparison, old and candidate compatibility. No claims about previously seen dates as pristine holdouts.",
+  "rollback": "Original 0.1.0 preview and earlier release unchanged. Private revision identifiers omitted."
+}

@@ -1,0 +1,10 @@
+{
+  "year": "2021",
+  "rows": 133187728,
+  "restore_checked_bytes": 4127602050,
+  "raw_slice_sha256": "08e61386c30a478aed37de19963b336a1ec3f7586fe4900973aab3850e54e8ca",
+  "old_verify_rejected": true,
+  "damage_rejections_per_reader": 6,
+  "strict_and_ranges": true,
+  "workers": 4
+}

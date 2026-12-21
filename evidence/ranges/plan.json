@@ -1,0 +1,7 @@
+{
+  "exp_id":"original-020-read",
+  "parent":"c5d0409",
+  "scan":"Use the verified v1 map and eight independently checked order buckets. Compute the real raw A/F sum, no cached answers or derived data. Preserve the strict full-payload scan separately. No writer changes. Reduce cold OS bytes at least 50% vs c5d0409 on each session and aim for Parquet parity. Require lower median wall time than c5d0409 in each cache and session plus matching counts, raw totals and full restoration.",
+  "lookup":"Reduce wasted work decoding unrelated ticker prices and requesting timestamp pages. Require faster pooled fixed-window median than c5d0409 in both caches and below Parquet in both years, no increase in hit blocks or median OS cold lookup bytes. Report each session and AAPL separately, show small differences and tails. Same workload and raw answers. Stop at 3 unsuccessful attempts.",
+  "protocol":"Small paired screens, then 6 scan orders for current, new and Parquet 262K and 12 randomized paired repetitions of 24 fixed plus 16 opening AAPL windows per session, in both file cache states. Matched clock gates. Explicit CRC scope. Archive bytes must be identical. Preserve all checks for the strict path."
+}

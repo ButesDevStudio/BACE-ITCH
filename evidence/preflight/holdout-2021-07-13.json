@@ -1,0 +1,23 @@
+{
+  "archive_bytes": 16325618,
+  "archive_sha256": "3d47313fdf6feaabb9e3335f09425ba20d36afb407b730243ff73c5071ea192f",
+  "binary_sha256": {
+    "candidate": "2eb0a46c102535c67c7174b27fa08581bb79c503c826978114079f4a8eb7ef6f",
+    "reference": "1b1d8abc4a655c30da58b6dedc00c841b3697276428d3306c425e3346b6b9210"
+  },
+  "checks": {
+    "archive_comparisons": 3,
+    "cross_reader_verifications": 2,
+    "four_worker_wire_scans": 2,
+    "query_comparisons": 2,
+    "restores_1_worker": 2,
+    "restores_4_worker": 2,
+    "verified_conversions": 4
+  },
+  "distinct_binaries": true,
+  "query_windows": 1,
+  "rows": 2097152,
+  "source_bytes": 63218962,
+  "source_sha256": "9146995ee6e936c2f48cfd1b0c7e74466912141b7d6b9fe2f346af3ff3f41a1b",
+  "verified": true
+}

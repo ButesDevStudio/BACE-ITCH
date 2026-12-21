@@ -1,0 +1,26 @@
+{
+  "2019": {
+    "archive_bytes": 558338019,
+    "blocks": 1232,
+    "page_size": 16384,
+    "compressed_qty": 18366183,
+    "pages_with_qty": 7605,
+    "qty_page_bytes": 124600320,
+    "lanes": 117197604,
+    "range_requested_B": 118175661,
+    "checked_range_pages": 8450,
+    "checked_page_bytes": 138444800
+  },
+  "2021": {
+    "archive_bytes": 973207803,
+    "blocks": 2033,
+    "page_size": 16384,
+    "compressed_qty": 36935907,
+    "pages_with_qty": 12545,
+    "qty_page_bytes": 205537280,
+    "lanes": 193674866,
+    "range_requested_B": 195275826,
+    "checked_range_pages": 13979,
+    "checked_page_bytes": 229031936
+  }
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "year": "2019",
+    "cache": "cold",
+    "reader": "original",
+    "n": 6,
+    "ms": 2523.0681455,
+    "original_time_over_reader": 1.0,
+    "median_disk_B": 558338048.0,
+    "disk_exceptions": 0,
+    "peak_rss_B": 23166976
+  },
+  {
+    "year": "2019",
+    "cache": "cold",
+    "reader": "pq65",
+    "n": 6,
+    "ms": 856.697042,
+    "original_time_over_reader": 2.9451113075046664,
+    "median_disk_B": 133050368.0,
+    "disk_exceptions": 0,
+    "peak_rss_B": 52346880
+  },
+  {
+    "year": "2019",
+    "cache": "cold",
+    "reader": "pq262",
+    "n": 6,
+    "ms": 613.567729,
+    "original_time_over_reader": 4.1121265448757,
+    "median_disk_B": 87752704.0,
+    "disk_exceptions": 0,
+    "peak_rss_B": 19906560
+  },
+  {
+    "year": "2019",
+    "cache": "warm",
+    "reader": "original",
+    "n": 6,
+    "ms": 2497.379229,
+    "original_time_over_reader": 1.0,
+    "median_disk_B": 0.0,
+    "disk_exceptions": 0,
+    "peak_rss_B": 24969216
+  },
+  {
+    "year": "2019",
+    "cache": "warm",
+    "reader": "pq65",
+    "n": 6,
+    "ms": 510.286,
+    "original_time_over_reader": 4.894077495757281,
+    "median_disk_B": 0.0,
+    "disk_exceptions": 0,
+    "peak_rss_B": 52330496
+  },
+  {
+    "year": "2019",
+    "cache": "warm",
+    "reader": "pq262",
+    "n": 6,
+    "ms": 493.0917295,
+    "original_time_over_reader": 5.064735584862411,
+    "median_disk_B": 0.0,
+    "disk_exceptions": 0,
+    "peak_rss_B": 19988480
+  },
+  {
+    "year": "2021",
+    "cache": "cold",
+    "reader": "original",
+    "n": 6,
+    "ms": 4694.7593545,
+    "original_time_over_reader": 1.0,
+    "median_disk_B": 973209600.0,
+    "disk_exceptions": 0,
+    "peak_rss_B": 27459584
+  },
+  {
+    "year": "2021",
+    "cache": "cold",
+    "reader": "pq65",
+    "n": 6,
+    "ms": 1413.292229,
+    "original_time_over_reader": 3.3218603047310746,
+    "median_disk_B": 233340928.0,
+    "disk_exceptions": 0,
+    "peak_rss_B": 79921152
+  },
+  {
+    "year": "2021",
+    "cache": "cold",
+    "reader": "pq262",
+    "n": 6,
+    "ms": 1003.602625,
+    "original_time_over_reader": 4.677906611194844,
+    "median_disk_B": 145453056.0,
+    "disk_exceptions": 0,
+    "peak_rss_B": 26886144
+  },
+  {
+    "year": "2021",
+    "cache": "warm",
+    "reader": "original",
+    "n": 6,
+    "ms": 4636.3944795,
+    "original_time_over_reader": 1.0,
+    "median_disk_B": 0.0,
+    "disk_exceptions": 0,
+    "peak_rss_B": 26247168
+  },
+  {
+    "year": "2021",
+    "cache": "warm",
+    "reader": "pq65",
+    "n": 6,
+    "ms": 834.176021,
+    "original_time_over_reader": 5.558052932212013,
+    "median_disk_B": 0.0,
+    "disk_exceptions": 0,
+    "peak_rss_B": 80101376
+  },
+  {
+    "year": "2021",
+    "cache": "warm",
+    "reader": "pq262",
+    "n": 6,
+    "ms": 806.3247295,
+    "original_time_over_reader": 5.7500338385690055,
+    "median_disk_B": 0.0,
+    "disk_exceptions": 0,
+    "peak_rss_B": 26886144
+  }
+]

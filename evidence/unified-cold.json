@@ -1,0 +1,316 @@
+{
+  "binary": "s6unified",
+  "check": "Every trial matched the raw source reference, had two zero-residency checks and a positive process disk counter delta.",
+  "years": {
+    "2019": {
+      "unified": {
+        "n": 240,
+        "p50_ms": 0.937271,
+        "p95_ms": 3.683042,
+        "p99_ms": 3.8385,
+        "max_ms": 3.890292,
+        "requested_B": 27657.0,
+        "disk_B": 176128.0,
+        "disk_total_B": 52592640,
+        "blocks": 1.0,
+        "peak_query_RSS_B": 6995968,
+        "vs_direct": {
+          "median_wins": 24,
+          "not_faster": []
+        }
+      },
+      "direct": {
+        "n": 240,
+        "p50_ms": 2.4405,
+        "p95_ms": 2.9251669999999996,
+        "p99_ms": 3.465959,
+        "max_ms": 4.262166000000001,
+        "requested_B": 1130338.5,
+        "disk_B": 1179648.0,
+        "disk_total_B": 276889600,
+        "blocks": 2.0,
+        "peak_query_RSS_B": 8699904,
+        "vs_unified": {
+          "median_wins": 0,
+          "not_faster": [
+            {
+              "window_id": 0,
+              "ms": 2.4577085,
+              "control_ms": 0.882729
+            },
+            {
+              "window_id": 1,
+              "ms": 2.4833545,
+              "control_ms": 0.8401045
+            },
+            {
+              "window_id": 2,
+              "ms": 2.5426045,
+              "control_ms": 1.818708
+            },
+            {
+              "window_id": 3,
+              "ms": 2.8932085,
+              "control_ms": 0.86025
+            },
+            {
+              "window_id": 4,
+              "ms": 2.5258130000000003,
+              "control_ms": 0.9532085
+            },
+            {
+              "window_id": 5,
+              "ms": 2.1083335000000005,
+              "control_ms": 0.894271
+            },
+            {
+              "window_id": 6,
+              "ms": 2.8202915,
+              "control_ms": 0.8761875
+            },
+            {
+              "window_id": 7,
+              "ms": 2.3342505,
+              "control_ms": 0.932375
+            },
+            {
+              "window_id": 8,
+              "ms": 2.4056664999999997,
+              "control_ms": 1.567479
+            },
+            {
+              "window_id": 9,
+              "ms": 2.4834585000000002,
+              "control_ms": 0.913292
+            },
+            {
+              "window_id": 10,
+              "ms": 2.4783540000000004,
+              "control_ms": 1.0378954999999999
+            },
+            {
+              "window_id": 11,
+              "ms": 2.516187,
+              "control_ms": 0.955209
+            },
+            {
+              "window_id": 12,
+              "ms": 2.315417,
+              "control_ms": 1.31925
+            },
+            {
+              "window_id": 13,
+              "ms": 2.4459375,
+              "control_ms": 1.0504585
+            },
+            {
+              "window_id": 14,
+              "ms": 2.4577295,
+              "control_ms": 0.8534165
+            },
+            {
+              "window_id": 15,
+              "ms": 2.5226245,
+              "control_ms": 0.9370835
+            },
+            {
+              "window_id": 16,
+              "ms": 2.1107915,
+              "control_ms": 1.9124585
+            },
+            {
+              "window_id": 17,
+              "ms": 2.4466875000000003,
+              "control_ms": 1.00125
+            },
+            {
+              "window_id": 18,
+              "ms": 2.1099165,
+              "control_ms": 0.9246460000000001
+            },
+            {
+              "window_id": 19,
+              "ms": 2.1258335,
+              "control_ms": 0.901313
+            },
+            {
+              "window_id": 20,
+              "ms": 2.459979,
+              "control_ms": 0.8985415000000001
+            },
+            {
+              "window_id": 21,
+              "ms": 2.5169165,
+              "control_ms": 0.897396
+            },
+            {
+              "window_id": 22,
+              "ms": 2.4317085,
+              "control_ms": 0.967625
+            },
+            {
+              "window_id": 23,
+              "ms": 2.101313,
+              "control_ms": 0.898729
+            }
+          ]
+        }
+      }
+    },
+    "2021": {
+      "unified": {
+        "n": 240,
+        "p50_ms": 1.7084165,
+        "p95_ms": 1.967792,
+        "p99_ms": 2.032291,
+        "max_ms": 2.137042,
+        "requested_B": 35839.5,
+        "disk_B": 212992.0,
+        "disk_total_B": 73564160,
+        "blocks": 1.0,
+        "peak_query_RSS_B": 6995968,
+        "vs_direct": {
+          "median_wins": 24,
+          "not_faster": []
+        }
+      },
+      "direct": {
+        "n": 240,
+        "p50_ms": 2.681125,
+        "p95_ms": 3.2369999999999997,
+        "p99_ms": 3.471583,
+        "max_ms": 4.325125,
+        "requested_B": 1536067.0,
+        "disk_B": 1581056.0,
+        "disk_total_B": 403865600,
+        "blocks": 2.0,
+        "peak_query_RSS_B": 8830976,
+        "vs_unified": {
+          "median_wins": 0,
+          "not_faster": [
+            {
+              "window_id": 0,
+              "ms": 2.9198755,
+              "control_ms": 1.659354
+            },
+            {
+              "window_id": 1,
+              "ms": 2.9188125,
+              "control_ms": 1.7631665
+            },
+            {
+              "window_id": 2,
+              "ms": 2.9245004999999997,
+              "control_ms": 1.679729
+            },
+            {
+              "window_id": 3,
+              "ms": 2.835813,
+              "control_ms": 1.6097085
+            },
+            {
+              "window_id": 4,
+              "ms": 2.615521,
+              "control_ms": 1.6595835
+            },
+            {
+              "window_id": 5,
+              "ms": 3.3263335,
+              "control_ms": 1.7394375
+            },
+            {
+              "window_id": 6,
+              "ms": 2.563729,
+              "control_ms": 1.9273125
+            },
+            {
+              "window_id": 7,
+              "ms": 3.0121045,
+              "control_ms": 1.731021
+            },
+            {
+              "window_id": 8,
+              "ms": 2.599896,
+              "control_ms": 1.8622705000000002
+            },
+            {
+              "window_id": 9,
+              "ms": 3.0774790000000003,
+              "control_ms": 1.6602085
+            },
+            {
+              "window_id": 10,
+              "ms": 3.0178125,
+              "control_ms": 1.729979
+            },
+            {
+              "window_id": 11,
+              "ms": 2.7181455,
+              "control_ms": 1.8545625000000001
+            },
+            {
+              "window_id": 12,
+              "ms": 2.6254584999999997,
+              "control_ms": 1.760271
+            },
+            {
+              "window_id": 13,
+              "ms": 2.607187,
+              "control_ms": 1.545208
+            },
+            {
+              "window_id": 14,
+              "ms": 2.6686664999999996,
+              "control_ms": 1.9586255000000001
+            },
+            {
+              "window_id": 15,
+              "ms": 2.5402294999999997,
+              "control_ms": 1.8089585000000001
+            },
+            {
+              "window_id": 16,
+              "ms": 2.4801455,
+              "control_ms": 1.777063
+            },
+            {
+              "window_id": 17,
+              "ms": 2.895771,
+              "control_ms": 1.778979
+            },
+            {
+              "window_id": 18,
+              "ms": 2.5708124999999997,
+              "control_ms": 1.794854
+            },
+            {
+              "window_id": 19,
+              "ms": 2.5829375,
+              "control_ms": 1.6545204999999998
+            },
+            {
+              "window_id": 20,
+              "ms": 2.6057915,
+              "control_ms": 1.746979
+            },
+            {
+              "window_id": 21,
+              "ms": 2.6827505,
+              "control_ms": 1.5862915
+            },
+            {
+              "window_id": 22,
+              "ms": 2.5485204999999995,
+              "control_ms": 1.581208
+            },
+            {
+              "window_id": 23,
+              "ms": 2.591792,
+              "control_ms": 1.6953545
+            }
+          ]
+        }
+      }
+    }
+  }
+}

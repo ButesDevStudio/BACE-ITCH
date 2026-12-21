@@ -1,0 +1,45 @@
+[package]
+name = "bace-bench"
+version = "0.2.0-rc.1"
+edition = "2021"
+publish = false
+
+[dependencies]
+arrow = { version = "=56.2.1", default-features = false }
+parquet = { version = "=56.2.1", default-features = false, features = ["arrow", "zstd"] }
+bytes = "1"
+pco = "=1.1.0"
+serde_json = "1"
+libc = "0.2"
+zstd = "0.13"
+arrow-ipc = "=56.2.1"
+bytemuck = "1"
+
+[lib]
+name = "bace_cstream"
+path = "src/cstream.rs"
+crate-type = ["cdylib"]
+test = false
+doctest = false
+
+[features]
+cstream = ["arrow/ffi"]
+fast-restore = []
+checked-pages = []
+ingest-trace = ["checked-pages"]
+typed-itch = ["checked-pages"]
+full-fast = ["checked-pages", "fast-restore"]
+bulk-ingest = ["typed-itch"]
+compare-wire = ["bulk-ingest"]
+cold-advice = ["checked-pages"]
+fast-wire = ["checked-pages"]
+parallel-restore = ["fast-wire"]
+
+# Independent of the older flat research export at the repository root.
+[workspace]
+
+[[bin]]
+name = "bace"
+path = "src/product.rs"
+required-features = ["full-fast", "compare-wire", "cold-advice", "parallel-restore"]
+test = false

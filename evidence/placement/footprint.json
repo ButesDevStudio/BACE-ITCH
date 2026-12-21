@@ -1,0 +1,28 @@
+{
+  "2019": {
+    "archive_bytes": 558338019,
+    "blocks": 1232,
+    "page_size": 16384,
+    "quantity_payload_bytes": 18366183,
+    "left": 6906,
+    "right": 1966,
+    "map_page": 984,
+    "map_page_crossings": 2,
+    "original_pages": 8450,
+    "always_left_pages": 7696,
+    "placed_pages": 5343
+  },
+  "2021": {
+    "archive_bytes": 973207803,
+    "blocks": 2033,
+    "page_size": 16384,
+    "quantity_payload_bytes": 36935907,
+    "left": 11841,
+    "right": 2910,
+    "map_page": 1513,
+    "map_page_crossings": 2,
+    "original_pages": 13979,
+    "always_left_pages": 12793,
+    "placed_pages": 9386
+  }
+}

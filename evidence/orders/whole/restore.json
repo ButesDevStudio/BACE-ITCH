@@ -1,0 +1,9 @@
+{
+  "session": "whole",
+  "restore_byte_match": true,
+  "bytes": 12952050754,
+  "messages": 423285709,
+  "workers": 1,
+  "binary": "82a5c199f6f7d8e4af2506c5891d164217904d5495beaa1d0df0a87ccaf78598",
+  "sha256": "a324b2cc6daa0992e411d021b1f714cbc614dc5d1d3f2828b19b79d3f9fbe75b"
+}

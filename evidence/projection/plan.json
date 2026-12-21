@@ -1,0 +1,10 @@
+{
+  "experiment": "original-020-add-shares",
+  "frozen": "0de46e1d051332d9b168f798e0e1f5d88d3a73f3",
+  "hypothesis": "Decode only add_shares for a verified full-day-slice sum. Keep stored record CRC32C across all payload bytes. Match the typed and independent raw sums with an unchanged archive.",
+  "gate": "Reject on any source-byte, validation, requested lookup range, query answer, hit-block, or archive mismatch. Require >= 2x faster than 0.1.1 on each cold and warm scan median, and lower lookup medians than Parquet 262K on both sessions for both workloads. Record slower tails and per-window medians, avoid attribution of timing noise. No claims of equality of physical I/O across formats.",
+  "scan": "All three single-worker readers. Six trials per reader/date/cache in all six orders. Wall from open to close, excludes process launch and gate. Frozen 0.1.1, projected 0.2.0 and fastest frozen Parquet 262K BSS Zstd 3.",
+  "lookup": "All 24 fixed and 16 AAPL opening windows per date, twelve repetitions each for three readers, two of each permutation. Identical mincore cache gate. Fresh opens, independent raw reference for every window. Distinguish fixed and stress.",
+  "days": ["2019","2021"],
+  "binary_011": "2eb0a46c102535c67c7174b27fa08581bb79c503c826978114079f4a8eb7ef6f"
+}

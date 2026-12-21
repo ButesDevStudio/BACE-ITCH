@@ -1,0 +1,57 @@
+{
+  "window": "2019-07-30 09:31–09:32 ET (overlaps development windows)",
+  "criterion": "Smallest bytes of writers within 10% of the fastest typed encode duration. One screen per layout. No tie.",
+  "zstd": 3,
+  "dictionary": [
+    "symbol",
+    "locate",
+    "kind"
+  ],
+  "delta": [
+    "ns_since_midnight",
+    "tracking"
+  ],
+  "encoding_for": "remaining numeric fields",
+  "rows": [
+    {
+      "group_rows": 262144,
+      "encoding": "bss",
+      "archive_bytes": 13178879,
+      "typed_encode_ns": 260270376,
+      "rows": 1071799,
+      "source_bytes": 33122680,
+      "verified_bytes": 33122680
+    },
+    {
+      "group_rows": 262144,
+      "encoding": "delta",
+      "archive_bytes": 16710910,
+      "typed_encode_ns": 310554540,
+      "rows": 1071799,
+      "source_bytes": 33122680,
+      "verified_bytes": 33122680
+    },
+    {
+      "group_rows": 65536,
+      "encoding": "bss",
+      "archive_bytes": 13237756,
+      "typed_encode_ns": 264571417,
+      "rows": 1071799,
+      "source_bytes": 33122680,
+      "verified_bytes": 33122680
+    },
+    {
+      "group_rows": 65536,
+      "encoding": "delta",
+      "archive_bytes": 16769714,
+      "typed_encode_ns": 312167334,
+      "rows": 1071799,
+      "source_bytes": 33122680,
+      "verified_bytes": 33122680
+    }
+  ],
+  "selected": [
+    262144,
+    "bss"
+  ]
+}

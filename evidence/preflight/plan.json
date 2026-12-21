@@ -1,0 +1,11 @@
+{
+  "reps": {
+    "frozen": 36,
+    "AAPL": 36
+  },
+  "binary": "2eb0a46c102535c67c7174b27fa08581bb79c503c826978114079f4a8eb7ef6f",
+  "preflight": "7ccb19217401613e5eef70db2a2e26f9fd79fc060592b2d1491ed21259b58eed",
+  "rule": "b5d52abf0156ce90c45be1c36a855ab80341e107d24703121a61b32cb06d049c",
+  "sums": 6,
+  "seed": "10*int(year)+int(warm)"
+}
